@@ -1,6 +1,5 @@
 # Data and generated files
 data/raw/*.csv
-models/*.joblib
 reports/*.png
 reports/*.csv
 __pycache__/
