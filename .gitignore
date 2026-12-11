@@ -1,0 +1,10 @@
+# Data and generated files
+data/raw/*.csv
+models/*.joblib
+reports/*.png
+reports/*.csv
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
